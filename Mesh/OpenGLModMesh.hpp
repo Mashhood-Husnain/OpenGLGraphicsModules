@@ -31,6 +31,7 @@ public:
     OpenGLModMesh(OpenGLModMesh&& other) noexcept;
     OpenGLModMesh& operator=(OpenGLModMesh&& other) noexcept;
 
+    OpenGLModMesh() = default;
     OpenGLModMesh(const std::vector<float> &vertices, const std::vector<int> &attributes, const std::vector<unsigned int> &indices={});
     ~OpenGLModMesh();
 
