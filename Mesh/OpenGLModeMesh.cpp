@@ -120,7 +120,7 @@ OpenGLModMesh OpenGLModMesh::circle(float radius, int segments, glm::vec3 color,
 
 OpenGLModMesh OpenGLModMesh::ellipse(glm::vec2 radius, int segments, glm::vec3 color, bool filled)
 {
-    color_ = glm::vec4(color, color, color, 1.0f);
+    color_ = glm::vec4(color, 1.0f);
 
     segments = std::max(segments, 3);
 
@@ -169,7 +169,7 @@ OpenGLModMesh OpenGLModMesh::ellipse(glm::vec2 radius, int segments, glm::vec3 c
 
 OpenGLModMesh OpenGLModMesh::rectangle(glm::vec2 size, glm::vec3 color, bool filled)
 {
-    color_ = glm::vec4(color, color, color, 1.0f);
+    color_ = glm::vec4(color, 1.0f);
 
     float hw = size.x / 2.0f;
     float hh = size.y / 2.0f;
