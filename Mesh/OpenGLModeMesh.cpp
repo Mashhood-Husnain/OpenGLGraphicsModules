@@ -161,3 +161,30 @@ OpenGLModMesh OpenGLModMesh::ellipse(glm::vec2 radius, int segments, glm::vec3 c
     
     return mesh;
 }
+
+
+OpenGLModMesh OpenGLModMesh::rectangle(glm::vec2 size, glm::vec3 color, bool filled)
+{
+    float hw = size.x / 2.0f;
+    float hh = size.y / 2.0f;
+
+    std::vector<float> vertices =
+    {
+        -hw, -hh, 0.0f, color.r, color.g, color.b,
+        hw, -hh, 0.0f, color.r, color.g, color.b,
+        hw, hh, 0.0f, color.r, color.g, color.b,
+        -hw, hh, 0.0f, color.r, color.g, color.b,
+    };
+
+    std::vector<unsigned int> indices =
+    {
+        0, 1, 2,
+        2, 3, 0
+    };
+
+    OpenGLModMesh mesh(vertices, {3, 3}, indices);
+
+    if (!filled) mesh.draw_mode = GL_LINE_LOOP;
+
+    return mesh;
+}

@@ -40,6 +40,8 @@ public:
     static OpenGLModMesh circle(float radius, int segments=32, glm::vec3 color=glm::vec3(1.0f), bool filled=true);
     static OpenGLModMesh ellipse(glm::vec2 radius, int segments=32, glm::vec3 color=glm::vec3(1.0f), bool filled=true);
 
+    static OpenGLModMesh rectangle(glm::vec2 size, glm::vec3 color, bool filled);
+
     glm::mat4 modelMatrix() const;
 
 };
