@@ -25,6 +25,7 @@ public:
     float rotation = 0.0f;
     glm::vec4 tint{1.0f};
     unsigned int draw_mode = GL_TRIANGLES;
+    static glm::vec4 color_;
 
     OpenGLModMesh(const OpenGLModMesh&) = delete;
     OpenGLModMesh& operator=(const OpenGLModMesh&) = delete;
